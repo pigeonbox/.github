@@ -10,7 +10,7 @@
 无需注册、开源自托管：Docker / Kubernetes / 桌面客户端 / NAS 应用 / 路由器随你部署。
 
 [![License](https://img.shields.io/github/license/pigeonbox/pigeonbox?color=blue)](https://github.com/pigeonbox/pigeonbox/blob/main/LICENSE)
-[![Go](https://img.shields.io/badge/Go-1.26-00ADD8?logo=go&logoColor=white)](https://go.dev)
+[![Go](https://img.shields.io/badge/Go-1.27-00ADD8?logo=go&logoColor=white)](https://go.dev)
 [![Vue](https://img.shields.io/badge/Vue-3-4FC08D?logo=vuedotjs&logoColor=white)](https://vuejs.org)
 [![Downloads](https://img.shields.io/github/downloads/pigeonbox/pigeonbox/total?label=%E5%AE%89%E8%A3%85%E5%8C%85%E4%B8%8B%E8%BD%BD)](https://github.com/pigeonbox/pigeonbox/releases)
 
@@ -109,7 +109,7 @@ helm install pigeonbox pigeonbox/pigeonbox -n pigeonbox --create-namespace
 - 🗄️ 威联通 QTS：下载 `qnap-v*` QPKG（x86_64 / arm_64，原生免 Docker，QTS 4.5+），App Center 手动安装
 - 📦 群晖 / 绿联 / 铁威马：下载 `synology-v*` SPK（DSM 7.2+）或 `ugreen-v*`/`terramaster-v*` compose 部署包，按包内说明导入
 
-> 默认管理员 `admin / admin123`，生产环境务必用 `PB_ADMIN_PASSWORD` 覆盖（生产模式下未注入将拒绝创建默认管理员）。
+> 自 3.0.0 起不再播种默认管理员 `admin / admin123`：首次打开站点按 `/setup` 首启向导建号；无人值守部署请通过 `PB_ADMIN_PASSWORD` 环境变量预置强口令。
 
 **🕊️ PigeonBeam 设备直传（独立应用，两台设备端到端互传）**
 
